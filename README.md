@@ -38,7 +38,7 @@ The page works on phones and laptops.
 | Sound, hold to charge, share button | `js/main.js` |
 | Pencil, Cel and Anime slider | `js/era-slider.js` |
 | Trees | `js/roots-drawing.js`, `js/blossom-tree.js` |
-| Pictures and video | `assets/` (keep the same file names) |
+| Pictures and video | `assets/` |
 
 ## Credits
 
