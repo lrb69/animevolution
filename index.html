@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page by page: how anime grew</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Literata:opsz,wght@7..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1 class="shine">Someone drew this by hand.</h1>
+        <p class="hook">Now AI can animate fights no studio ever made.</p>
+        <p>How anime grew, page by page. By LRB.</p>
+        <div class="card">
+          <img
+            src="assets/images/goku-sketch.jpg"
+            alt="Pencil drawing of kid Goku flexing one arm, in a notebook"
+          />
+        </div>
+        <small
+          >“Goku” by Centella., licensed under
+          <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Dragon Ball © its rights
+          holders.</small
+        >
+      </section>
+
+      <section class="grown roots-era" id="roots">
+        <div class="stem" aria-hidden="true"></div>
+        <div class="rootwall">
+          <canvas id="rootink" width="640" height="820" aria-hidden="true"></canvas>
+          <button
+            type="button"
+            class="pin"
+            style="left: 4.06%; top: 50.98%; rotate: -5deg"
+            data-full="assets/images/card-dragon-ball.jpg"
+            aria-label="Enlarge Dragon Ball"
+          >
+            <img src="assets/images/card-dragon-ball-small.jpg" alt="" /><b>Dragon Ball</b><i>1986</i>
+          </button>
+          <button
+            type="button"
+            class="pin"
+            style="left: 28.12%; top: 56.34%; rotate: 3deg"
+            data-full="assets/images/card-sailor-moon.jpg"
+            aria-label="Enlarge Sailor Moon"
+          >
+            <img src="assets/images/card-sailor-moon-small.jpg" alt="" /><b>Sailor Moon</b><i>1992</i>
+          </button>
+          <button
+            type="button"
+            class="pin"
+            style="left: 62.19%; top: 53.41%; rotate: -2.3deg"
+            data-full="assets/images/card-yu-yu-hakusho.jpg"
+            aria-label="Enlarge Yu Yu Hakusho"
+          >
+            <img src="assets/images/card-yu-yu-hakusho-small.jpg" alt="" /><b>Yu Yu Hakusho</b><i>1992</i>
+          </button>
+          <button
+            type="button"
+            class="pin"
+            style="left: 3.12%; top: 75.12%; rotate: 3.4deg"
+            data-full="assets/images/card-jojo.jpg"
+            aria-label="Enlarge JoJo"
+          >
+            <img src="assets/images/card-jojo-small.jpg" alt="" /><b>JoJo</b><i>manga, 1987</i>
+          </button>
+          <button
+            type="button"
+            class="pin"
+            style="left: 46.88%; top: 78.05%; rotate: 1.7deg"
+            data-full="assets/images/card-cowboy-bebop.jpg"
+            aria-label="Enlarge Cowboy Bebop"
+          >
+            <img src="assets/images/card-cowboy-bebop-small.jpg" alt="" /><b>Cowboy Bebop</b><i>1998</i>
+          </button>
+          <button
+            type="button"
+            class="pin"
+            style="left: 73.91%; top: 75.85%; rotate: -4.6deg"
+            data-full="assets/images/card-one-piece.jpg"
+            aria-label="Enlarge One Piece"
+          >
+            <img src="assets/images/card-one-piece-small.jpg" alt="" /><b>One Piece</b><i>1999</i>
+          </button>
+        </div>
+        <div id="zoom" role="dialog" aria-modal="true" aria-label="Enlarged picture" hidden>
+          <img alt="" />
+          <p></p>
+        </div>
+        <script src="js/roots-drawing.js"></script>
+        <h2>Roots</h2>
+        <p>
+          I was seven, visiting my older cousin, when I met Dragon Ball. We watched it together, all the way
+          into the Frieza and Cell saga.
+        </p>
+        <p>Then came episode 191 of Dragon Ball Z.</p>
+        <div class="manga">
+          <div class="frame">
+            <img
+              src="assets/images/father-son-kamehameha.png"
+              alt="Manga art of the father and son Kamehameha"
+            /><span class="flare"></span>
+          </div>
+          <p class="m1">FATHER-SON</p>
+          <span class="sfx" aria-hidden="true">ドン!!</span>
+          <p class="m2">KAMEHAMEHA!!</p>
+        </div>
+        <p>I had goosebumps all over, and I was screaming with excitement. I still remember it today.</p>
+        <p>
+          I didn’t know then that people had drawn that moment by hand. Years later, edits on my Instagram
+          feed sent me back, and this time I saw the work behind every frame.
+        </p>
+        <script src="js/fighter-poses.js"></script>
+        <figure class="eras">
+          <canvas
+            id="fighter"
+            width="640"
+            height="480"
+            role="img"
+            aria-label="One original fighter drawn as a pencil sketch, a cel painting and a modern anime render"
+          ></canvas>
+          <input
+            id="era-range"
+            type="range"
+            min="0"
+            max="200"
+            value="0"
+            aria-label="Move from pencil to cel to neon"
+          />
+          <figcaption><span>Pencil</span><span>Cel</span><span>Anime</span></figcaption>
+        </figure>
+        <script src="js/era-slider.js"></script>
+        <small id="soundtip">Tap 🔇 for sound</small>
+        <button id="charge">Hold to charge</button>
+        <div class="slot"><!-- Paste Roots video embed here --></div>
+      </section>
+
+      <section class="grown trunk-era" id="trunk">
+        <div class="stem" aria-hidden="true"></div>
+        <h2>Trunk</h2>
+        <p>The roots made way for the sturdy trunk, and now it will branch out in unimaginable ways.</p>
+        <p>Then came episode 65 of Boruto, where I watched Naruto and Sasuke take on Momoshiki.</p>
+        <div class="duel">
+          <div class="shot a"><img src="assets/images/momoshiki.jpg" alt="Manga art of Momoshiki" /></div>
+          <div class="shot b">
+            <img
+              src="assets/images/naruto-and-sasuke.jpg"
+              alt="Manga art of Naruto and Sasuke: we will take you down"
+            />
+          </div>
+        </div>
+        <p class="ik">Ik that this is not from the Momoshiki fight, genius &gt;&lt;</p>
+        <ul class="words">
+          <li><b lang="ja">チームワーク</b><span>Teamwork</span></li>
+          <li><b lang="ja">キレのある作画</b><span>Crisp animation</span></li>
+          <li><b lang="ja">殺陣</b><span>Choreography</span></li>
+          <li><b lang="ja">音響</b><span>Sound</span></li>
+        </ul>
+        <p>The whole scene came together. Anime has come so far :)</p>
+        <div class="slot"><!-- Paste Trunk video embed here --></div>
+      </section>
+
+      <section class="grown branches-era" id="branches">
+        <div class="stem" aria-hidden="true"></div>
+        <canvas
+          id="ink"
+          width="640"
+          height="800"
+          role="img"
+          aria-label="Ink painting of a blossoming tree with many branches"
+        ></canvas>
+        <script src="js/blossom-tree.js"></script>
+        <h2>Branches</h2>
+        <p>
+          We are seeing characters from different anime interact in ways we never imagined. On my Instagram
+          feed, Whis fights Saitama in a battle made with AI, and it looks absolutely cracked. Seeing anime
+          keep evolving excites me.
+        </p>
+        <p>
+          What I hope comes next: dream fights no studio has made, and people who can’t draw, like me, getting
+          to tell their own stories. The ones I’ll remember will still be the ones that gave me goosebumps.
+        </p>
+        <video
+          class="reel"
+          controls
+          playsinline
+          preload="metadata"
+          poster="assets/images/whis-vs-saitama-poster.jpg"
+          src="assets/video/whis-vs-saitama.mp4"
+        ></video>
+        <small
+          >AI-generated fan video by <a href="https://www.instagram.com/pantheons.io/">@pantheons.io</a> on
+          Instagram. Not official footage.</small
+        >
+      </section>
+
+      <section>
+        <p class="shout">
+          Page by hand-drawn page, anime grew its roots. From them rose the tree we love today, and with AI,
+          its branches may reach higher than we can imagine.
+        </p>
+        <p>Remember your nostalgia</p>
+        <button id="share">Share this story</button>
+        <p id="sharemsg" role="status"></p>
+        <p class="contact"><a href="mailto:areyoushil@gmail.com">Contact me: areyoushil@gmail.com</a></p>
+      </section>
+    </main>
+    <script src="js/limbs.js"></script>
+    <div id="flash"></div>
+    <div id="hud">
+      <span id="era">Hand-drawn</span>
+      <div id="track"><div id="bar"></div></div>
+      <strong id="lvl">0</strong><button id="snd" aria-pressed="false" aria-label="Turn sound on">🔇</button>
+    </div>
+    <button id="off" hidden>Power down</button>
+    <script src="js/sounds-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/manga-panel.js"></script>
+    <script src="js/duel-panels.js"></script>
+
+    <div class="sidek l" lang="ja" aria-hidden="true"></div>
+    <div class="sidek r" aria-hidden="true"></div>
+    <script src="js/side-labels.js"></script>
+  </body>
+</html>
