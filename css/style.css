@@ -1091,13 +1091,14 @@ button.pin {
 }
 .reel {
   display: block;
-  width: 100vw;
-  max-width: 44rem;
-  margin-left: 50%;
-  translate: -50% 0;
+  width: min(100vw, 44rem);
+  margin-left: calc(50% - min(50vw, 22rem));
   aspect-ratio: 16/9;
   background: #000;
   border-block: 6px solid #17130f;
+}
+.reel:fullscreen {
+  border: 0;
 }
 .branches-era small a {
   color: #b3261e;
