@@ -183,7 +183,8 @@
       shot > 0
         ? "HAAAAA!"
         : ["Ka…", "Ka… me…", "Ka… me… ha…", "Ka… me… ha… me…"][Math.min(3, Math.floor(k * 4))];
-    g.fillText(words, cx, H * 0.3);
+    const lines = words.length > 8 ? [words.slice(0, 7), words.slice(8)] : [words];
+    lines.forEach((line, i) => g.fillText(line, cx, H * 0.3 + i * Math.min(44, W * 0.1) * 1.5));
   }
   function shake(n) {
     document.querySelector("main").style.translate =
