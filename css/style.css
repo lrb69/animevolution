@@ -14,10 +14,6 @@ html {
 body {
   margin: 0;
   color: var(--ink);
-  font:
-    1.15rem/1.75 Literata,
-    Georgia,
-    serif;
   overflow-x: hidden;
 }
 h1,
@@ -52,24 +48,18 @@ h2 {
   }
 }
 h1 {
-  font-size: clamp(2.7rem, 11vw, 5.5rem);
   margin: 0 0 1rem;
-  filter: drop-shadow(5px 5px 0 #b3123f);
 }
 h2 {
-  font-size: clamp(2.6rem, 10vw, 4.5rem);
   margin: 0 0 1rem;
-  transform: rotate(-3deg);
 }
 main {
   position: relative;
   max-width: 40rem;
   margin: auto;
-  padding: 0 1.25rem 0 5rem;
 }
 section {
   min-height: 85vh;
-  padding: 10vh 0;
   position: relative;
 }
 section:first-child::before {
@@ -95,16 +85,18 @@ section:first-child::before {
   position: relative;
   margin: 1.5rem auto;
   max-width: 22rem;
-  border: 6px solid var(--ink);
-  transform: rotate(2deg);
-  animation: aura 1.6s ease-in-out infinite alternate;
   overflow: hidden;
 }
 .card::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(110deg, transparent 40%, #fff9 50%, transparent 60%);
+  background: linear-gradient(
+    110deg,
+    transparent 40%,
+    #fff9 50%,
+    transparent 60%
+  );
   transform: translateX(-120%);
   animation: glint 3.5s infinite;
 }
@@ -138,19 +130,9 @@ small {
   font-size: 0.8rem;
 }
 .shout {
-  font-size: clamp(1.9rem, 7vw, 3.3rem);
   margin: 2rem 0;
   color: var(--gold);
   text-shadow: 4px 4px 0 #b3123f;
-}
-.burst {
-  color: #fff;
-  transform: rotate(-4deg);
-  text-shadow:
-    0 0 10px var(--blue),
-    0 0 30px var(--blue),
-    0 0 70px var(--blue);
-  animation: charge 0.18s linear infinite alternate;
 }
 @keyframes charge {
   to {
@@ -174,12 +156,6 @@ small {
 .grown h2 {
   text-shadow: none;
 }
-.grown .burst {
-  text-shadow:
-    0 0 10px var(--blue),
-    0 0 30px var(--blue),
-    0 0 70px var(--blue);
-}
 .grown .shout:not(.burst) {
   text-shadow: 4px 4px 0 #b3123f;
 }
@@ -190,7 +166,6 @@ small {
 .limb {
   position: absolute;
   z-index: -1;
-  opacity: 0.55;
   left: -4.4rem;
   top: 0;
   width: calc(100% + 4.4rem);
@@ -207,14 +182,7 @@ small {
 .limb path {
   fill: none;
   stroke: currentColor;
-  stroke-linecap: round;
   vector-effect: non-scaling-stroke;
-}
-.limb .spark {
-  stroke: #fff;
-  stroke-width: 1.5px;
-  stroke-dasharray: 3 45;
-  animation: surge 0.7s linear infinite;
 }
 @keyframes surge {
   to {
@@ -222,7 +190,6 @@ small {
   }
 }
 button {
-  font-size: 1.1rem;
   padding: 1rem 2rem;
   border: 0;
   background: var(--orange);
@@ -260,7 +227,6 @@ section {
 }
 .roots-era p,
 .trunk-era p,
-.roots-era .shout.burst,
 .roots-era a {
   text-shadow: none;
   color: var(--fg);
@@ -270,25 +236,16 @@ section {
 .trunk-era h2 {
   animation: none;
   background: none;
-  color: var(--fg);
 }
 .roots-era .limb {
-  color: #6b6357;
   filter: none;
-  opacity: 0.35;
-}
-.roots-era .spark {
-  display: none;
 }
 .trunk-era .limb {
-  color: #c2410c;
   filter: none;
-  opacity: 0.4;
 }
 .panels {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 0.6rem;
   margin: 2rem 0;
 }
 .panels b {
@@ -296,12 +253,9 @@ section {
     1.3rem/1.2 "Press Start 2P",
     Impact,
     sans-serif;
-  background: #fff;
   border: 4px solid #17130f;
   box-shadow: 5px 5px 0 #c2410c;
-  padding: 2rem 0.5rem;
   text-align: center;
-  rotate: -2deg;
   opacity: 0;
   scale: 2;
 }
@@ -335,7 +289,11 @@ section {
   -webkit-touch-callout: none;
   display: block;
   margin: 1.5rem auto;
-  background: linear-gradient(90deg, #35c8ff var(--p, 0%), var(--orange) var(--p, 0%));
+  background: linear-gradient(
+    90deg,
+    #35c8ff var(--p, 0%),
+    var(--orange) var(--p, 0%)
+  );
 }
 .full {
   display: block;
@@ -346,30 +304,19 @@ section {
   fill: none;
   stroke: var(--gold);
   stroke-width: 5;
-  stroke-linecap: round;
   filter: drop-shadow(0 0 6px var(--orange));
 }
 #hud {
   position: fixed;
-  right: 8px;
-  bottom: calc(8px + env(safe-area-inset-bottom));
   z-index: 9;
-  width: 9rem;
-  padding: 0.4rem 0.6rem;
   background: #0d0b2bee;
   color: #fff6e5;
-  border: 2px solid var(--gold);
-  font-size: 0.75rem;
-  line-height: 1.4;
 }
 #bar {
-  height: 6px;
-  background: var(--gold);
   width: 0;
 }
 #hud button,
 #off {
-  font-size: 0.75rem;
   padding: 0.35rem 0.6rem;
   box-shadow: none;
   margin-top: 0.3rem;
@@ -429,28 +376,11 @@ section {
 .limb {
   opacity: 0.3;
 }
-.roots-era .limb {
-  opacity: 0.22;
-}
-.trunk-era .limb {
-  opacity: 0.25;
-}
 small {
   opacity: 0.75;
   margin-top: 0.5rem;
 }
-#flip {
-  border-radius: 8px;
-  box-shadow: 0 14px 30px #0004;
-}
-#hud {
-  width: 7.5rem;
-  border: 1px solid var(--gold);
-  border-radius: 12px;
-  font-size: 0.7rem;
-}
 #charge {
-  border-radius: 99px;
   min-width: 15rem;
 }
 body {
@@ -459,7 +389,6 @@ body {
     monospace;
 }
 h1 {
-  font-size: clamp(1.7rem, 7.5vw, 3.4rem);
   line-height: 1.4;
 }
 h2 {
@@ -477,13 +406,8 @@ h2 {
   overflow-wrap: anywhere;
 }
 img,
-canvas,
-#flip {
+canvas {
   image-rendering: pixelated;
-}
-#flip {
-  border-radius: 0;
-  box-shadow: 8px 8px 0 #0004;
 }
 .card {
   transform: none;
@@ -511,12 +435,14 @@ button,
   line-height: 1.5;
 }
 #hud {
-  width: 9.5rem;
-  border: 4px solid var(--gold);
   font-size: 0.55rem;
 }
 #bar {
-  background: repeating-linear-gradient(90deg, var(--gold) 0 8px, transparent 8px 11px);
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold) 0 8px,
+    transparent 8px 11px
+  );
 }
 .limb,
 .full {
@@ -537,15 +463,6 @@ body::after {
   pointer-events: none;
   background: repeating-linear-gradient(transparent 0 3px, #0000001a 3px 4px);
 }
-.aura {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 100%;
-  height: 100%;
-  z-index: -2;
-  pointer-events: none;
-}
 .roots-era .limb {
   color: #8a8272;
   opacity: 0.55;
@@ -560,17 +477,6 @@ body::after {
 }
 .limb path:not(.spark) {
   stroke-linecap: square;
-}
-.limb .spark {
-  display: inline;
-  stroke: #fff;
-  stroke-width: 3px;
-}
-.roots-era .limb .spark {
-  stroke: #d8cfb8;
-}
-.trunk-era .limb .spark {
-  stroke: #ffd23f;
 }
 section:last-of-type .shout {
   text-shadow: none;
@@ -599,27 +505,6 @@ section:first-child::before {
 }
 .branches-era .stem {
   background: #35c8ff;
-}
-.band {
-  position: relative;
-  height: 14rem;
-  margin-bottom: 1.5rem;
-}
-.band .limb {
-  z-index: 0;
-  left: -4.4rem;
-  top: 0;
-  width: calc(100% + 4.4rem);
-  height: 100%;
-  opacity: 1;
-}
-.roots-era .band .limb {
-  color: #8a8272;
-  opacity: 1;
-}
-.branches-era .band .limb {
-  color: #35c8ff;
-  opacity: 1;
 }
 #hud {
   top: 0;
@@ -679,14 +564,6 @@ h1 {
   line-height: 1.3;
   color: var(--gold);
 }
-.cue {
-  display: block;
-  text-align: center;
-  margin-top: 1.5rem;
-  color: var(--gold);
-  text-decoration: none;
-  animation: cue 1s steps(3) infinite alternate;
-}
 @keyframes cue {
   to {
     translate: 0 8px;
@@ -711,22 +588,6 @@ h1 {
   display: flex;
   justify-content: space-between;
 }
-.shout.burst,
-.roots-era .shout.burst {
-  line-height: 1.15;
-  margin: 1rem 0;
-  transform: none;
-  rotate: none;
-  translate: none;
-  animation: none;
-}
-.kame {
-  display: block;
-  width: 100%;
-  max-width: 13rem;
-  margin: 0;
-  animation: beam 0.25s steps(2) infinite alternate;
-}
 @keyframes beam {
   to {
     filter: brightness(1.35) drop-shadow(0 0 6px #35c8ff);
@@ -737,10 +598,6 @@ h1 {
 }
 main {
   padding: 0 1.25rem;
-}
-.band .limb {
-  left: 0;
-  width: 100%;
 }
 h1.shine,
 h2 {
@@ -772,7 +629,10 @@ h2 {
   content: "";
   position: absolute;
   inset: -30%;
-  background: repeating-conic-gradient(#17130f 0 0.5deg, transparent 0.5deg 3.2deg);
+  background: repeating-conic-gradient(
+    #17130f 0 0.5deg,
+    transparent 0.5deg 3.2deg
+  );
   -webkit-mask: radial-gradient(transparent 28%, #000 62%);
   mask: radial-gradient(transparent 28%, #000 62%);
   animation: lines 0.24s steps(2) infinite;
@@ -917,7 +777,11 @@ h2 {
 .super .grown.branches-era {
   --bg: #efe6d0;
   --fg: #1c1613;
-  background-image: repeating-linear-gradient(8deg, #78603708 0 1px, transparent 1px 4px);
+  background-image: repeating-linear-gradient(
+    8deg,
+    #78603708 0 1px,
+    transparent 1px 4px
+  );
 }
 .branches-era p,
 .branches-era h2,
@@ -1011,12 +875,9 @@ button.pin {
   margin: 0.8rem 0 0;
 }
 .duel {
-  width: 100vw;
   max-width: 44rem;
   margin: 2rem 0 2rem 50%;
   translate: -50% 0;
-  padding: 8px 0;
-  background: #17130f;
   overflow: hidden;
 }
 .shot {
@@ -1027,13 +888,6 @@ button.pin {
   display: block;
   width: 100%;
   image-rendering: auto;
-}
-.shot.a {
-  clip-path: polygon(0 0, 100% 0, 100% 93%, 0 100%);
-}
-.shot.b {
-  clip-path: polygon(0 7%, 100% 0, 100% 100%, 0 100%);
-  margin-top: -5%;
 }
 .duel.wait .shot {
   translate: -105% 0;
