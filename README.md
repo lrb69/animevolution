@@ -47,7 +47,7 @@ My part: The idea, the tree concept, the personal memories and the creative dire
 
 AI's part: It helped write the code, create the effects, suggest designs as per my direction, edit text and documentation, and troubleshoot problems.
 
-Other AI content: The anime fighter image is made using PixAI and the Whis vs. Saitama video are AI-generated. The video was made by @pantheons.io, and neither is official anime footage.
+Other AI content: The anime fighter image was made with PixAI, and the Whis vs. Saitama video is also AI-generated. The video was made by @pantheons.io. Neither is official anime footage.
 
 Checking: I reviewed the page during development and tested it on my own devices, including finding a full-screen video bug that was then fixed. AI also helped run tests and review the code.
 
