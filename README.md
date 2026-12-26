@@ -24,7 +24,6 @@ The page works on phones and laptops.
 
 ## How it was made
 
-- Concept, story and creative direction by me. Built with the help of AI.
 - The page is plain HTML, CSS and JavaScript, with no build step.
 - Uses Canvas animation and the Web Audio API.
 - Fonts load from Google Fonts.
@@ -39,6 +38,20 @@ The page works on phones and laptops.
 | Pencil, Cel and Anime slider | `js/era-slider.js` |
 | Trees | `js/roots-drawing.js`, `js/blossom-tree.js` |
 | Pictures and video | `assets/` |
+
+## Diligence statement
+
+I created Page by Page: how anime grew with help from Claude, an AI model by Anthropic.
+
+My part: The idea, the tree concept, the personal memories and the creative direction are mine. I chose what went in, asked for changes and decided when it was ready to publish.
+
+AI's part: It helped write the code, create the effects, suggest designs as per my direction, edit text and documentation, and troubleshoot problems.
+
+Other AI content: The anime fighter image is made using PixAI and the Whis vs. Saitama video are AI-generated. The video was made by @pantheons.io, and neither is official anime footage.
+
+Checking: I reviewed the page during development and tested it on my own devices, including finding a full-screen video bug that was then fixed. AI also helped run tests and review the code.
+
+Responsibility: I am responsible for what is published here, including its accuracy and credits. To report a mistake or request a removal, email areyoushil@gmail.com.
 
 ## Credits
 
